@@ -1,14 +1,14 @@
 {pkgs}: let
-  version = "3.0.2.5780";
+  version = "3.1.0.5799";
 
   source_sets = {
     linux_arm64 = {
       url = "https://github.com/Prowlarr/Prowlarr/releases/download/v${version}/Prowlarr.master.${version}.linux-core-arm64.tar.gz";
-      hash = "sha256-tCj+Toh8GZ6BXNI3NZOMCRNoXMIgSWB1vkL6Lbi86Zk=";
+      hash = "sha256-HnQmLPlV7mC4CR0QChCdZkAuV4bt5fO2j6dzR9ViF0o=";
     };
     linux_amd64 = {
       url = "https://github.com/Prowlarr/Prowlarr/releases/download/v${version}/Prowlarr.master.${version}.linux-core-x64.tar.gz";
-      hash = "sha256-IBzsK+nhxcSRCr4uzNFTOBzwbEUAumwAMSam9YEMJCY=";
+      hash = "sha256-6cZv09LF6UylHiSV656Z7hYATcOWysTnSQXRQI/jF2c=";
     };
   };
 in
