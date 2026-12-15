@@ -1,5 +1,5 @@
 {pkgs}: let
-  version = "1.6.2";
+  version = "1.6.3";
   python = pkgs.python3.withPackages (ps: [
     ps.pillow
     ps.lxml
@@ -13,7 +13,7 @@ in
 
     src = pkgs.fetchurl {
       url = "https://github.com/morpheus65535/bazarr/releases/download/v${version}/bazarr.zip";
-      hash = "sha256-gtHGHqhQiyhQPYIL1ZJDYMxQNGfn3lH6KSBcrDTCYns=";
+      hash = "sha256-leFVgen3ZO+VYJXzWT/6IanuthNFsFz9uZNniXgn+SE=";
     };
 
     nativeBuildInputs = [pkgs.unzip pkgs.makeWrapper];
