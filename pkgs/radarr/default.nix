@@ -1,14 +1,14 @@
 {pkgs}: let
-  version = "7.0.3.10918";
+  version = "7.1.2.11103";
 
   source_sets = {
     linux_arm64 = {
       url = "https://github.com/Radarr/Radarr/releases/download/v${version}/Radarr.master.${version}.linux-core-arm64.tar.gz";
-      hash = "sha256-ecl5me3RO9NO4PLNuC3mWfCdr/2jvnVI4Hrt2lYgRTg=";
+      hash = "sha256-iru8XCoGwpobpDgZUApX14vHmwwQStlseAUeYYQGx2M=";
     };
     linux_amd64 = {
       url = "https://github.com/Radarr/Radarr/releases/download/v${version}/Radarr.master.${version}.linux-core-x64.tar.gz";
-      hash = "sha256-FzfnIVDqmRyPIk/PUpxBm35sVnumcsvyemHxHJpR/o4=";
+      hash = "sha256-CYvlXh+lGiP7WqP4RQ32x+GCuTabAu/fIUVTNJ1Clnc=";
     };
   };
 in
